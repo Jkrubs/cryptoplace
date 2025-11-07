@@ -1,0 +1,53 @@
+.hero  {
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    margin-top:50px ;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.hero h1{
+    text-align: center;
+    font-size: 55px;
+}
+
+.search-bar{
+    width: 80%;
+    margin: auto;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background: white;
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+    
+}
+.form{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form input{
+    border: none;
+    background: transparent;
+    outline: none;
+}
+
+
+.form button{
+  width: 100px; 
+  height: 30px;
+  border: none;
+  background: #7827FF; 
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
