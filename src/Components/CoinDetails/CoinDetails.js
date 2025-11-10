@@ -1,11 +1,8 @@
-import React, { useContext, useEffect, useState } from 'react'
+import React, {  useEffect, useState } from 'react'
 import { useParams } from 'react-router'
-import { CoinContext } from '../Context/CoinContext'
-
 export const CoinDetails = () => {
     const {id} = useParams()
     const [coinData, setCoinData]=useState()
-    const{currency}=useContext(CoinContext)
 
     const fetchCoinData= async()=>{
         const url = `https://api.coingecko.com/api/v3/coins/${id}`;
