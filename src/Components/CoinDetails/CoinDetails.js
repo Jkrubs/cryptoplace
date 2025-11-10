@@ -6,6 +6,7 @@ export const CoinDetails = () => {
     const {id} = useParams()
     const [coinData, setCoinData]=useState()
     const{currency}=useContext(CoinContext)
+
     const fetchCoinData= async()=>{
         const url = `https://api.coingecko.com/api/v3/coins/${id}`;
         const options = {
@@ -24,7 +25,7 @@ export const CoinDetails = () => {
     }
     useEffect(()=>{
         fetchCoinData()
-    },[currency])
+    })
 
     if(coinData){
       return (

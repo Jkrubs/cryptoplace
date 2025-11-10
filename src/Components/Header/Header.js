@@ -5,7 +5,7 @@ import './Header.css'
 import {CoinContext} from '../Context/CoinContext'
 import { Link } from 'react-router-dom'
 export const Header = () => {
-    const{currency, setCurrency}=useContext(CoinContext)
+    const{setCurrency}=useContext(CoinContext)
 
     const handleCurrency=(event)=>{
         switch(event.target.value){
