@@ -1,6 +1,7 @@
 import React, {  useContext, useEffect, useState } from 'react'
 import { useParams } from 'react-router'
 import { CoinContext } from '../Context/CoinContext'
+import './CoinDetails.css'
 
 
 export const CoinDetails = () => {
@@ -33,7 +34,7 @@ export const CoinDetails = () => {
    <div className="coin-details">
     <div className="name">
         <img src={coinData.image.large} alt="" />
-        <h1>{coinData.name}</h1>
+        <h1>{`${coinData.name} (${coinData.symbol.toUpperCase()})`}</h1>
     </div>
     <div className="other-details">
         <div className="detail">
@@ -60,11 +61,13 @@ export const CoinDetails = () => {
    </div>
   )  
     }else{
+        return(
         <div className="spinner">
             <div className="spin">
                 
             </div>
         </div>
+        )
     }
   
 }

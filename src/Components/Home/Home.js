@@ -13,7 +13,14 @@ export const Home = () => {
   return (
     <div className="home-page">
         <Hero displayCoin={displayCoin} setDisplayCoin={setDisplayCoin} currency={currency}/>
+        {allCoin?
         <Coin displayCoin={displayCoin} setDisplayCoin={setDisplayCoin} currency={currency}/>
+        :
+        <div className="spinner">
+          <div className="spin"></div>
+        </div>
+        }
+        
     </div>
   )
 }

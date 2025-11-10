@@ -13,14 +13,21 @@
     text-decoration: none;
 }
 
+
+
 .table-layout p{
     display: flex;
     align-items: center;
 }
 
+.table-layout:first-child{
+    border-radius: 5px 5px 0px 0px;
+}
+
 
 .table-layout:last-child{
     border-bottom: none;
+    border-radius: 0px 0px 5px 5px;
 }
 
 .coin-name{
@@ -49,6 +56,9 @@
     }
 
     .table-layout{
-        grid-template-columns:0.5fr 2fr 1.5fr 1.5fr ;
+        grid-template-columns:0.5fr 2fr 1fr 1fr ;
+    }
+    .table-layout p{
+        font-size: 12px;
     }
 }

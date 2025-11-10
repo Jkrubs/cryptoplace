@@ -58,7 +58,10 @@
         font-size: 38px;
     }
     .search-bar{
-        width: 70%;
+        width: 80%;
+    }
+    .form button{
+        width: 150px;
     }
     
 }

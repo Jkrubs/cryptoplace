@@ -1,0 +1,85 @@
+.spinner{
+    display:grid;
+    place-self: center;
+    min-height: 80vh;
+}
+
+.spin{
+    width: 65px;
+    height: 65px;
+    place-self: center;
+    border: 5px solid #bdbdbd;
+    border-top-color: #4500c6;
+    border-radius: 50%;
+    animation: rotate 2s infinite;
+}
+
+
+.coin-details{
+    width:90% ;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+    flex-direction: column;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+
+.name h1{
+    font-size: 40px;
+    color: white;
+}
+
+.name img{
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.other-details{
+    color: white;
+    width: 60%;
+    margin: auto;
+}
+
+.detail{
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+border-bottom: 1px solid #bdbdbd;
+margin-bottom: 20px;
+padding-bottom: 10px;
+font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes rotate {
+    100%{
+        transform: rotate(360deg);
+    }
+    
+}
