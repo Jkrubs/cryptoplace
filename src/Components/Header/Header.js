@@ -1,5 +1,5 @@
 import React, { useContext } from 'react'
-import logo from 'C:/Users/HP/Desktop/Cryptoplace/cryptoplace/src/assets/logo.png'
+import logo from '../../assets/logo.png'
 import icon from 'C:/Users/HP/Desktop/Cryptoplace/cryptoplace/src/assets/arrow_icon.png'
 import './Header.css'
 import {CoinContext} from '../Context/CoinContext'
