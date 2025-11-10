@@ -67,3 +67,24 @@
 .sign-up img{
     width: 12px;
 }
+
+@media screen and (max-width:767px) {
+    .menu{
+        display: none;
+    }
+
+    .logo img{
+        width: 150px;
+    }
+
+    .button-menu{
+        gap: 10px;
+    }
+    .button-menu select{
+        width: 60px;
+    }
+
+    .sign-up{
+        width: 70px;
+    }
+}

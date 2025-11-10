@@ -1,8 +1,12 @@
-import React, {  useEffect, useState } from 'react'
+import React, {  useContext, useEffect, useState } from 'react'
 import { useParams } from 'react-router'
+import { CoinContext } from '../Context/CoinContext'
+
+
 export const CoinDetails = () => {
     const {id} = useParams()
     const [coinData, setCoinData]=useState()
+    const {currency}=useContext(CoinContext)
 
     const fetchCoinData= async()=>{
         const url = `https://api.coingecko.com/api/v3/coins/${id}`;
@@ -27,12 +31,39 @@ export const CoinDetails = () => {
     if(coinData){
       return (
    <div className="coin-details">
-    <h1>{coinData.name}</h1>
+    <div className="name">
+        <img src={coinData.image.large} alt="" />
+        <h1>{coinData.name}</h1>
+    </div>
+    <div className="other-details">
+        <div className="detail">
+            <div className="title">Crypto Market Rank</div>
+            <div className="number">{coinData.market_cap_rank}</div>
+        </div>
+        <div className="detail">
+            <div className="title">Current Price</div>
+            <div className="number">{currency.symbol} {coinData.market_data.current_price[currency.name].toLocaleString()}</div>
+        </div>
+        <div className="detail">
+            <div className="title">Market Cap</div>
+            <div className="number">{currency.symbol} {coinData.market_data.market_cap[currency.name].toLocaleString()}</div>
+        </div>
+        <div className="detail">
+            <div className="title">24 Hour High</div>
+            <div className="number">{currency.symbol} {coinData.market_data.high_24h[currency.name].toLocaleString()}</div>
+        </div>
+        <div className="detail">
+            <div className="title">24 Hour Low</div>
+            <div className="number">{currency.symbol} {coinData.market_data.low_24h[currency.name].toLocaleString()}</div>
+        </div>
+    </div>
    </div>
   )  
     }else{
-        <div className="loading">
-            <h1>Loading ...</h1>
+        <div className="spinner">
+            <div className="spin">
+                
+            </div>
         </div>
     }
   

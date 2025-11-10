@@ -10,7 +10,7 @@ export const Coin = ({displayCoin, setDisplayCoin, currency}) => {
       <p>Coins</p>
       <p>Price</p>
       <p>24 H Change</p>
-      <p>Market cap</p>
+      <p id='cap'>Market cap</p>
     </div>
     <div className="coin">
       {
@@ -23,7 +23,7 @@ export const Coin = ({displayCoin, setDisplayCoin, currency}) => {
                 </div>
               <p>{currency.symbol} {item.current_price.toLocaleString()}</p>
               <p className={item.market_cap_change_percentage_24h>0?'green':'red'}>{item.market_cap_change_percentage_24h}</p>
-              <p>{currency.symbol} {item.market_cap.toLocaleString()}</p>
+              <p id='cap'>{currency.symbol} {item.market_cap.toLocaleString()}</p>
             </Link>
           
         )

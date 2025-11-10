@@ -13,6 +13,11 @@
     text-decoration: none;
 }
 
+.table-layout p{
+    display: flex;
+    align-items: center;
+}
+
 
 .table-layout:last-child{
     border-bottom: none;
@@ -34,4 +39,16 @@
 
 .red{
     color: red;
+}
+
+
+
+@media screen and (max-width:767px) {
+    #cap{
+        display: none;
+    }
+
+    .table-layout{
+        grid-template-columns:0.5fr 2fr 1.5fr 1.5fr ;
+    }
 }

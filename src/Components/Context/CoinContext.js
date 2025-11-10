@@ -5,7 +5,7 @@ export const CoinContext=createContext(null)
 export const CoinContextProvider=(props)=>{
     const [allCoin, setAllCoin]=useState([])
     const [currency, setCurrency]=useState({
-        name:'usd',
+        name:"usd",
         symbol:'$'
     })
 

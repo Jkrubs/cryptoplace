@@ -1,3 +1,4 @@
+
 import { CoinDetails } from "./Components/CoinDetails/CoinDetails";
 import { CoinContextProvider } from "./Components/Context/CoinContext";
 import { Footer } from "./Components/Footer/Footer";
@@ -7,6 +8,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 
 function App() {
+
   return (
     <div className="App">
       <CoinContextProvider>
